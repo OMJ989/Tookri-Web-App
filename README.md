@@ -1,2 +1,2 @@
 # Tookri-Web-App
-Web App for Users 
+Progressive Web Application (PWA) of Quick Commerce 
